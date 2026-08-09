@@ -1,0 +1,34 @@
+#build folder
+bin/
+obj/
+
+
+#User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+#Visual Studio / IDE files
+.vs/
+.vscode/
+.idea/
+
+#Logs & temp files
+*.log
+*.tmp
+*.temp
+
+
+#Publish output
+publish/
+wwwroot/lib/
+
+
+#appsettin
+appsettings.Development.json
+
+
+#OS files add karo
+.DS_Store
+Thumbs.db

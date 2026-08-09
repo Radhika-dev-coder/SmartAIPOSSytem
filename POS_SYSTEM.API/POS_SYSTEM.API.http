@@ -1,0 +1,6 @@
+@POS_SYSTEM.API_HostAddress = http://localhost:5198
+
+GET {{POS_SYSTEM.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
